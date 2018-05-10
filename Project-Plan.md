@@ -15,3 +15,21 @@ To begin, python basics had to be studied, in order to compute a whole Python sc
 The second main difficulty found along the project was the computation of the NN, as the database had to be adapted in order to be able to read it as the neural network’s input. The whole project was being developed using TensorFlow, although it had finally been decided to use Pytorch to develop it, which delayed a bit the project, as the NN had to be remodeled to be able to compute it using this framework.
 
 The last difficulty in terms of time was the combination of the project development with a full-time job, which also delayed the original plan
+
+## Quick navigation:
+
+<a href="https://github.com/jdelarica/3DPCDL/wiki/About">
+   <img src="https://github.com/jdelarica/3DPCDL/blob/master/images/questionmark.png" width="15%"/>
+</a>
+<a href="https://www.paypal.me/USERNAME/">
+   <img src="https://github.com/jdelarica/3DPCDL/blob/master/images/introduction.png" width="15%">
+</a>
+<a href="https://github.com/jdelarica/3DPCDL/wiki/Project-Plan">
+<img src="https://github.com/jdelarica/3DPCDL/blob/master/images/calendar.png" width="15%">
+</a>
+<a href="https://www.paypal.me/USERNAME/">
+<img src="https://github.com/jdelarica/3DPCDL/blob/master/images/engranaje.png" width="15%">
+</a>
+<a href="https://www.paypal.me/USERNAME/">
+<img src="https://github.com/jdelarica/3DPCDL/blob/master/images/result.png" width="15%">
+</a><br>
