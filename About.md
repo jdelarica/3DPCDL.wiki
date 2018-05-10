@@ -10,3 +10,21 @@ On the one hand, as mentioned, the database of three-dimensional point clouds of
 On the other hand, a neural network is generated to be trained with the previously computed database as input, and observe the behavior of the comparison of point clouds given the key points mentioned above.
 
 All in all, the main objective of the project is the study of the behavior of neural networks in a specific case, for a possible application of augmented reality (AR). Therefore, the present work is a good basis for a possible alternative work, capable of generating an augmented reality application in which three-dimensional objects are inserted into two-dimensional images.
+
+## Quick navigation:
+
+<a href="https://github.com/jdelarica/3DPCDL/wiki/About">
+   <img src="https://github.com/jdelarica/3DPCDL/blob/master/images/questionmark.png" width="15%"/>
+</a>
+<a href="https://www.paypal.me/USERNAME/">
+   <img src="https://github.com/jdelarica/3DPCDL/blob/master/images/introduction.png" width="15%">
+</a>
+<a href="https://github.com/jdelarica/3DPCDL/wiki/Project-Plan">
+<img src="https://github.com/jdelarica/3DPCDL/blob/master/images/calendar.png" width="15%">
+</a>
+<a href="https://www.paypal.me/USERNAME/">
+<img src="https://github.com/jdelarica/3DPCDL/blob/master/images/engranaje.png" width="15%">
+</a>
+<a href="https://www.paypal.me/USERNAME/">
+<img src="https://github.com/jdelarica/3DPCDL/blob/master/images/result.png" width="15%">
+</a><br>
